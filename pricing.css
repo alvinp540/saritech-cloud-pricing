@@ -1,0 +1,95 @@
+
+
+
+body {  
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #504e4e;
+  line-height: 2;
+  padding: 2rem;
+}
+
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: #696464;
+}
+
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+
+.pricing-card {
+  background: #b6aeae;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-80px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.pricing-card.popular {
+  background: #a0c9ec;
+  border: 2px solid #007bff;
+  transform: scale(1.05);
+}
+
+
+.plan-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #007bff;
+}
+
+.plan-price {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+.plan-price span {
+  font-size: 1rem;
+  color: #666;
+}
+
+
+.plan-features {
+  list-style: none;
+  margin: 1rem 0;
+}
+.plan-features li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: #007bff;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.btn:hover {
+  background: #0056b3;
+}
+
+
+
